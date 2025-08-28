@@ -13,7 +13,7 @@ I’m an innovator driven by real-world impact — building at the intersection 
 - **FrontEnd**: Understand Typescript, Javascript, HTML and CSS fairly well
   - **Frameworks & Tools**: React.js, Node.js, MongoDB, Electron, Tailwind, Flask  
 - **Hardware**: Arduino, Raspberry Pi, ESP32, 3D printers, sensor networks, Linux, CustomBuilts  
-- **Other**: Git, Figma, LaTeX, SolidWorks, Fusion360, MATLAB, Firebase
+- **Other**: Git, Figma, LaTeX, Fusion360, Firebase
 
 ---
 
